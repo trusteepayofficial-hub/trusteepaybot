@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: telegram-premium-bot
+    env: python
+    plan: free
+    startCommand: "python bot.py"
